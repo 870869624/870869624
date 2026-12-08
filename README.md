@@ -7,7 +7,7 @@
   A passionate Golang backend development engineer from China
 </p>
 
-[![Github](https://img.shields.io/github/followers/mao888?label=Github&style=social)](https://github.com/870869624)
+[![GitHub Followers](https://img.shields.io/github/followers/870869624?label=followers&style=social)](https://github.com/870869624)
 [![Gitee](https://img.shields.io/badge/-Gitee-EA4335?style=flat-square&logo=Gitee&logoColor=white)](https://gitee.com/jing-haijun)
 [![BiliBili](https://img.shields.io/badge/-bilibili-blue)](https://space.bilibili.com/3493290657712533)
 [![CSDN](https://img.shields.io/badge/-CSDN-c14438?style=flat-square&logo=C&logoColor=white)](https://blog.csdn.net/u010155200)
@@ -18,11 +18,6 @@
 
 <a name="contributions"></a>
 <a href="#contributions"><img src="images/contributions.svg" alt="contributions"></a>
-
-<p align="center">
-  Visitor count<br />
-  <img src="https://profile-counter.glitch.me/mao888/count.svg" alt="visitor count" />
-</p>
 
 ### About me
 
@@ -40,10 +35,9 @@
 
 ### 🛠 Tech Stack
 
-[![Contributions Badge](https://badges.strrl.dev/contributions/all/mao888?style=flat-square)](https://github.com/870869624)
-[![Contributions Badge](https://badges.strrl.dev/contributions/weekly/mao888?style=flat-square)](https://github.com/870869624)
-[![Commits Badge](https://badges.strrl.dev/commits/weekly/mao888?style=flat-square)](https://github.com/870869624)
-[![Issues and PRs Badge](https://badges.strrl.dev/issues-and-prs/weekly/mao888?style=flat-square)](https://github.com/870869624)
+[![Contributions Badge](https://badges.strrl.dev/contributions/all/870869624?style=flat-square)](https://github.com/870869624)
+[![Commits Badge](https://badges.strrl.dev/commits/weekly/870869624?style=flat-square)](https://github.com/870869624)
+[![Issues and PRs Badge](https://badges.strrl.dev/issues-and-prs/weekly/870869624?style=flat-square)](https://github.com/870869624)
 
 ### 🤝 Connect with Me
 
@@ -72,14 +66,11 @@
 
 ## :octocat: Github Stats
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=870869624&layout=compact&text_color=daf7dc&bg_color=151515)](https://github.com/870869624)
-[![Readme Stats](https://github-readme-stats.vercel.app/api?username=870869624&show_icons=true&theme=gotham)](https://github.com/870869624)
-[![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=870869624&theme=gotham)](https://github.com/870869624)
+[![GitHub Repo stars](https://img.shields.io/github/stars/870869624/Golang-Guide?style=social)](https://github.com/870869624/Golang-Guide)
+[![GitHub forks](https://img.shields.io/github/forks/870869624/Golang-Guide?style=social)](https://github.com/870869624/Golang-Guide)
+[![GitHub issues](https://img.shields.io/github/issues/870869624/Golang-Guide)](https://github.com/870869624/Golang-Guide)
+[![Last commit](https://img.shields.io/github/last-commit/870869624/Golang-Guide)](https://github.com/870869624/Golang-Guide)
 
-## 🏆 GitHub Trophies
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=870869624&theme=nord&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=870869624/Golang-Guide&type=date&legend=top-left)](https://www.star-history.com/#870869624/Golang-Guide&type=date&legend=top-left)
+[![Contributions Badge](https://badges.strrl.dev/contributions/weekly/870869624?style=flat-square)](https://github.com/870869624)
+[![Commits Badge](https://badges.strrl.dev/commits/weekly/870869624?style=flat-square)](https://github.com/870869624)
+[![Issues and PRs Badge](https://badges.strrl.dev/issues-and-prs/weekly/870869624?style=flat-square)](https://github.com/870869624)
